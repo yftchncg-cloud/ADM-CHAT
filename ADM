@@ -1,0 +1,20 @@
+-- AUTO LOADER - SCRIPT 1 + SCRIPT 2 + SCRIPT 3
+-- Executa os três ao mesmo tempo
+
+local function load(url)
+    local ok, err = pcall(function()
+        loadstring(game:HttpGet(url))()
+    end)
+    if not ok then
+        warn("Erro ao carregar:", url, err)
+    end
+end
+
+-- Script 1 (Chat commands: speed / pulo / noclip / tp)
+load("https://pastefy.app/oXnLgRIA/raw")
+
+-- Script 2 (Fly GUI V3)
+load("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt")
+
+-- Script 3 (Novo script do Pastefy)
+load("https://pastefy.app/cPBU5wol/raw")
